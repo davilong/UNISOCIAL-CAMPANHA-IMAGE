@@ -5,4 +5,13 @@
 
 
 # IMAGE CAPA 01
-<img width="5803" height="3781" alt="IMG_6285" src="https://github.com/user-attachments/assets/f629403c-5475-4b1d-8a7f-ce7909baaf8a" />
+<img width="5803" height="3781" alt="IMG_6285" src="https://github.com/user-attachments/assets/f629403c-5475-4b1d-8a7f-ce7909baaf8a" />]
+
+#fotos carrosel
+<img width="4000" height="6000" alt="1 (5)" src="https://github.com/user-attachments/assets/7559b317-d059-47aa-be7e-51ab5ec7afd9" />
+<img width="6000" height="4000" alt="1 (4)" src="https://github.com/user-attachments/assets/be7d1405-9375-4724-8140-f96dfab621d0" />
+<img width="4000" height="6000" alt="1 (3)" src="https://github.com/user-attachments/assets/0708fbf0-ff44-4387-8369-81bf19dff379" />
+<img width="3557" height="5458" alt="1 (2)" src="https://github.com/user-attachments/assets/6077598d-9a4e-4ef6-b66b-7e4ebe3057aa" />
+<img width="3535" height="5303" alt="1 (1)" src="https://github.com/user-attachments/assets/466354ab-cfbc-4682-bb29-f2fbc10a64a1" />
+
+
